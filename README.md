@@ -63,3 +63,29 @@ This is a functional interface used to run a piece of code **after** the Spring 
 
 ##  Pro-Tip: The Future of Clients
 While `RestTemplate` is the classic choice, Spring now recommends the **`RestClient`** (introduced in Spring Boot 3.2/4.x) for synchronous calls or **`WebClient`** for reactive, non-blocking calls. Your knowledge of `RestTemplate` is a perfect foundation for these newer tools!
+
+---
+## Output in Client Application
+```terminal
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.1)
+
+2026-01-21T17:07:07.468+05:30  INFO 5836 --- [spring-client] [  restartedMain] c.e.s.SpringClientApplication            : Starting SpringClientApplication using Java 25.0.1 with PID 5836 (C:\Users\Hp\IdeaProjects\spring-boot-client-server-swagger-auth\spring-client\target\classes started by Hp in C:\Users\Hp\IdeaProjects\spring-boot-client-server-swagger-auth\spring-client)
+2026-01-21T17:07:07.496+05:30  INFO 5836 --- [spring-client] [  restartedMain] c.e.s.SpringClientApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-01-21T17:07:07.630+05:30  INFO 5836 --- [spring-client] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-21T17:07:07.630+05:30  INFO 5836 --- [spring-client] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-21T17:07:09.515+05:30  INFO 5836 --- [spring-client] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-01-21T17:07:09.751+05:30  INFO 5836 --- [spring-client] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-21T17:07:09.753+05:30  INFO 5836 --- [spring-client] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-21T17:07:10.500+05:30  INFO 5836 --- [spring-client] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2868 ms
+2026-01-21T17:07:11.358+05:30  INFO 5836 --- [spring-client] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-01-21T17:07:11.367+05:30  INFO 5836 --- [spring-client] [  restartedMain] c.e.s.SpringClientApplication            : Started SpringClientApplication in 4.709 seconds (process running for 5.689)
+Response from API: Hello World! **👈 see here**
+```

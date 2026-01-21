@@ -87,5 +87,5 @@ While `RestTemplate` is the classic choice, Spring now recommends the **`RestCli
 2026-01-21T17:07:10.500+05:30  INFO 5836 --- [spring-client] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2868 ms
 2026-01-21T17:07:11.358+05:30  INFO 5836 --- [spring-client] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
 2026-01-21T17:07:11.367+05:30  INFO 5836 --- [spring-client] [  restartedMain] c.e.s.SpringClientApplication            : Started SpringClientApplication in 4.709 seconds (process running for 5.689)
-Response from API: Hello World! **👈 see here**
+Response from API: Hello World! 👈 **see here**
 ```
